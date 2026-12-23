@@ -3,7 +3,7 @@
 ## Candidate Details
 
 - **Candidate Name:** Arrya Das
-- **Roll Number:** `[Enter Your Roll Number]`
+- **Roll Number:** 260102211
 
 ## Project Overview
 
