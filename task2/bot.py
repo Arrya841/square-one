@@ -19,12 +19,12 @@ INF = 1000000
 PIECE_VALUES = {
     chess.PAWN: 100,
     chess.KNIGHT: 320,
-    chess.BISHOP: 335,
+    chess.BISHOP: 335,#why higher then knight?
     chess.ROOK: 500,
     chess.QUEEN: 900,
     chess.KING: 0,
 }
-
+#where this magic no. came from?
 PST = {
     chess.PAWN: [
          0,  0,  0,  0,  0,  0,  0,  0,
@@ -100,9 +100,7 @@ class ChessBot:
         self.completed_depth = 0
         self.tt = {}
 
-    # --------------------------------------------------------
     # TIME MANAGEMENT
-    # --------------------------------------------------------
 
     def time_check(self):
         if time.perf_counter() >= self.deadline:
