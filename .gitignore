@@ -2,5 +2,8 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 *.pyc
-
+.venv/
+*.joblib
+*.zip
+task1/Data/
 task1/data/
